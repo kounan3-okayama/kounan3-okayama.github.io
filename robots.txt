@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kounan3-okayama.github.io/sitemap.xml
