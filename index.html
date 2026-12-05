@@ -621,6 +621,17 @@ html{
   scroll-padding-top:80px;
 }
 
+/* スマホで自動認識された電話番号の装飾を抑制 */
+footer {
+  color: #fff;
+}
+
+footer a[x-apple-data-detectors],
+footer a[href^="tel:"] {
+  color: #fff !important;
+  text-decoration: none !important;
+}
+
 </style>
 </head>
 
@@ -793,7 +804,7 @@ html{
 <table>
 
 <tr>
-<th>募集職種</th>
+<th>募集職種 ①</th>
 <td>配管作業（職方）<span class="recruit-badge">※募集中</span>
 </td>
 </tr>
@@ -851,7 +862,7 @@ html{
 <table>
 
 <tr>
-<th>募集職種</th>
+<th>募集職種 ②</th>
 <td>現場事務（施工管理者）<span class="recruit-badge">※募集中</span>
 </td>
 </tr>
@@ -954,7 +965,8 @@ d="M0,64L60,74.7C120,85,240,107,360,106.7C480,107,600,85,720,69.3C840,53,960,43,
 </p>
 
 <p>
-〒700-0945 岡山県岡山市南区新保397-15　TEL：086-231-2155／FAX：086-221-3370 
+〒700-0945 岡山県岡山市南区新保397-15
+TEL：086-231-2155／FAX：086-221-3370
 </p>
 
 </div>
