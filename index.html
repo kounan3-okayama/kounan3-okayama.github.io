@@ -14,7 +14,6 @@
 <link rel="canonical" href="https://kounan3-okayama.github.io/">
 
 <style>
-
 *{
   margin:0;
   padding:0;
@@ -34,7 +33,6 @@ body{
     #f8fcff 0%,
     #eef8fc 100%
   );
-
 }
 
 header{
@@ -424,175 +422,46 @@ footer{
 }
 
 .company-layout{
-    display:flex;
-    gap:40px;
-    align-items:flex-start;
+  display:flex;
+  gap:40px;
+  align-items:flex-start;
 }
 
 .company-table{
-    flex:1;
+  flex:1;
 }
 
 .company-image{
-    width:360px;
-    flex-shrink:0;
+  width:360px;
+  flex-shrink:0;
 }
 
 .company-image img{
-    width:100%;
-    display:block;
-    border-radius:15px;
-    box-shadow:0 8px 20px rgba(0,0,0,.15);
+  width:100%;
+  display:block;
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(0,0,0,.15);
 }
 
 .footer-wave{
-    line-height:0;
-    overflow:hidden;
-    margin-bottom:-2px;
+  line-height:0;
+  overflow:hidden;
+  margin-bottom:-2px;
 }
 
 .footer-wave svg{
-    display:block;
-    width:100%;
-    height:90px;
-    margin-bottom:-1px;
+  display:block;
+  width:100%;
+  height:90px;
+  margin-bottom:-1px;
 }
 
 footer{
-    background:#023047;
-    color:#fff;
-    text-align:center;
-    padding:1px 30px 20px; /* 上余白、左右余白、下余白 */
-    margin-top:-2px;
-}
-
-@media(max-width:956px){
-
-  html{
-    scroll-padding-top:65px;
-  }
-
-  header{
-    padding:15px 5%;
-  }
-
-  .logo{
-    font-size:24px;
-  }
-
-  .logo img{
-    width:50px;
-    margin-right:10px;
-  }
-
-  header.shrink{
-    padding:8px 5%;
-  }
-
-  header.shrink .logo{
-    font-size:20px;
-    margin-left:10px;
-  }
-
-  header.shrink .logo img{
-    width:35px;
-  }
-
-  header.shrink .recruit{
-    font-size:14px;
-  }
-
-  header.shrink nav a{
-    font-size:16px;
-  }
-
- .hamburger{
-    display:block;
-    width:28px;
-    height:22px;
-    position:relative;
-    background:none;
-    border:none;
-    cursor:pointer;
-    z-index:1100;
-
-    margin-right:12px;
-    top:-0px;
-  }
-
-  nav{
-  position:fixed;
-  top:80px;
-  right:-100%;
-  width:150px;
-
-  background:#fff;
-  border-radius:12px 0 0 12px;
-  box-shadow:0 8px 30px rgba(0,0,0,.15);
-
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-
-  padding:15px 0;
-  transition:.35s ease;
-}
-
-  nav.active{
-    right:0;
-  }
-
-  nav a{
-    display:block;
-    margin:10px 0;
-    font-size:16px;
-  }
-
-  .hero h1{
-    font-size:26px;
-  }
-  
-  .hero p{
-    font-size:18px;
-  }
-
-  .recruit{
-    font-size:15px;
-  }
-  
-  section{
-    padding:70px 6%;
-  }
-
-  .reason{
-    padding:30px;
-  }
-
-  .company{
-    padding:20px;
-  }
-
-  .company th,
-  .company td{
-    display:block;
-    width:100%;
-    padding:10px 0;
-  }
-
-  .company th{
-    border-bottom:none;
-    font-weight:bold;
-    color:#0077b6;
-  }
-
-  .company td{
-    padding-bottom:18px;
-  }
-
-  .tel{
-    font-size:24px;
-  }
-
+  background:#023047;
+  color:#fff;
+  text-align:center;
+  padding:1px 30px 20px; /* 上余白、左右余白、下余白 */
+  margin-top:-2px;
 }
 
 .fade{
@@ -627,23 +496,144 @@ html{
 
 @media screen and (max-width:956px){
 
-/*会社住所・TEL・FAX*/
+html{
+  scroll-padding-top:65px;
+}
+
+header{
+  padding:15px 5%;
+}
+
+.logo{
+  font-size:24px;
+}
+
+.logo img{
+  width:50px;
+  margin-right:10px;
+}
+
+header.shrink{
+  padding:8px 5%;
+}
+
+header.shrink .logo{
+  font-size:20px;
+  margin-left:10px;
+}
+
+header.shrink .logo img{
+  width:35px;
+}
+
+header.shrink .recruit{
+  font-size:14px;
+}
+
+header.shrink nav a{
+  font-size:16px;
+}
+
+.hamburger{
+  display:block;
+  width:28px;
+  height:22px;
+  position:relative;
+  background:none;
+  border:none;
+  cursor:pointer;
+  z-index:1100;
+
+  margin-right:12px;
+  top:-0px;
+}
+
+nav{
+  position:fixed;
+  top:80px;
+  right:-100%;
+  width:150px;
+
+  background:#fff;
+  border-radius:12px 0 0 12px;
+  box-shadow:0 8px 30px rgba(0,0,0,.15);
+
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+
+  padding:15px 0;
+  transition:.35s ease;
+}
+
+nav.active{
+  right:0;
+}
+
+nav a{
+  display:block;
+  margin:10px 0;
+  font-size:16px;
+}
+
+.hero h1{
+  font-size:26px;
+}
+  
+.hero p{
+  font-size:18px;
+}
+
+.recruit{
+  font-size:15px;
+}
+  
+section{
+  padding:70px 6%;
+}
+
+.reason{
+  padding:30px;
+}
+
+.company{
+  padding:20px;
+}
+
+.company th,
+.company td{
+  display:block;
+  width:100%;
+  padding:10px 0;
+}
+
+.company th{
+  border-bottom:none;
+  font-weight:bold;
+  color:#0077b6;
+}
+
+.company td{
+  padding-bottom:18px;
+}
+
+.tel{
+  font-size:24px;
+}
+
 footer{
   font-size:14px;
   color: #fff;
 }
 
-/*会社名*/
 .footer-info p:first-child{
   font-size:17px;
 }
 
-/*Copyright表記*/
 .copyright{
   font-size:12px;
 }
 
-/* スマホで自動認識された電話番号の装飾を抑制 */
 footer a[x-apple-data-detectors],
 footer a[href^="tel:"] {
   color: #fff !important;
