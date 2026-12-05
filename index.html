@@ -23,6 +23,7 @@
 body{
   font-family:"Yu Gothic","游ゴシック",YuGothic,sans-serif;
   line-height:1.8;
+  font-size:17px;
   color:#292929;
   background:#edf2f5;
 }
@@ -123,7 +124,7 @@ nav a::after{
   bottom:0;
   width:100%;
   height:3px;
-  background:#0077b6;
+  background:#00649b;
   transform:scaleX(0);
   transform-origin:center;
   transition:transform .3s ease;
@@ -254,7 +255,7 @@ section{
 
 .section-title h2{
   font-size:24px;
-  color:#0077b6;
+  color:#00649b;
 }
 
 .contact.section-title{
@@ -312,7 +313,7 @@ section{
   background:#fff;
   border:1px solid #dce5eb;
   border-radius:15px;
-  padding:35px;
+  padding:25px 30px;
   box-shadow:0 4px 12px rgba(0,0,0,0.08);
 
   transition:
@@ -326,7 +327,7 @@ section{
 }
 
 .card h3{
-  color:#0077b6;
+  color:#00649b;
   margin-bottom:15px;
 }
 
@@ -357,7 +358,7 @@ section{
   background:#fff;
   border:1px solid #dce5eb;
   border-radius:20px;
-  padding:50px;
+  padding:20px 35px;
   max-width:900px;
   margin:0 auto;
   box-shadow:0 4px 12px rgba(0,0,0,0.08);
@@ -376,13 +377,19 @@ section{
   width:180px;
   border-bottom:1px solid #ddd;
   padding:18px 40px;
-  text-align:left;
+  text-align:center;
+  font-weight:bold;
 }
 
 .company td{
   border-bottom:1px solid #ddd;
   padding:18px 40px;
   text-align:left;
+}
+
+.company tr:last-child th,
+.company tr:last-child td{
+  border-bottom:none;
 }
 
 .contact{
@@ -392,7 +399,7 @@ section{
 
 .tel{
   font-size:24px;
-  color:#0077b6;
+  color:#00649b;
   font-weight:bold;
   margin:0px 0 10px;
 }
@@ -602,23 +609,35 @@ section{
   padding:20px;
 }
 
-.company th,
-.company td{
-  display:block;
-  width:100%;
-  padding:10px 0;
+.company table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
 }
 
-.company th{
-  border-bottom:none;
-  font-weight:bold;
-  color:#0077b6;
+.company th {
+  display: table-cell;
+  width: 32%;
+  padding: 14px 8px;
+  text-align: center;
+  vertical-align: middle;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #292929;
+  border-bottom: 1px solid #ddd;
 }
 
-.company td{
-  padding-bottom:18px;
+.company td {
+  display: table-cell;
+  width: 68%;
+  padding: 14px 8px;
+  text-align: left;
+  vertical-align: top;
+  font-size: 17px;
+  line-height: 1.9;
+  overflow-wrap: break-word;
+  border-bottom: 1px solid #ddd;
 }
-
 .tel{
   font-size:24px;
 }
@@ -747,34 +766,34 @@ footer a[href^="tel:"] {
 <table>
 
 <tr>
-<th>会社名</th>
+<th>会　社　名</th>
 <td>光南工業株式会社</td>
 </tr>
 
 
 <tr>
-<th>所在地</th>
+<th>所　在　地</th>
 <td>岡山県岡山市南区新保397-15</td>
 </tr>
 
 <tr>
-<th>創業</th>
+<th>創　業</th>
 <td>
 昭和38年9月</td>
 </tr>
 
 <tr>
-<th>代表者</th>
+<th>代　表　者</th>
 <td>妹尾　幸三</td>
 </tr>
 
 <tr>
-<th>TEL</th>
+<th>T E L</th>
 <td>086-231-<span>2155</span></td>
 </tr>
 
 <tr>
-<th>FAX</th>
+<th>F A X</th>
 <td>086-221-<span>3370</span></td>
 </tr>
 
@@ -815,8 +834,8 @@ footer a[href^="tel:"] {
 <table>
 
 <tr>
-<th>募集職種 ①</th>
-<td>配管作業（職方）<span class="recruit-badge">※募集中</span>
+<th>募集職種</th>
+<td>① 配管作業（職方）<span class="recruit-badge">※募集中</span>
 </td>
 </tr>
 
@@ -844,14 +863,14 @@ footer a[href^="tel:"] {
 </tr>
 
 <tr>
-<th>休日</th>
+<th>休　日</th>
 <td>
 日曜・祝日・第2土曜日・年末年始・GW・夏季休暇
 </td>
 </tr>
 
 <tr>
-<th>給与</th>
+<th>給　与</th>
 <td>経験・能力を考慮し決定</td>
 </tr>
 
@@ -873,8 +892,8 @@ footer a[href^="tel:"] {
 <table>
 
 <tr>
-<th>募集職種 ②</th>
-<td>現場事務（施工管理者）<span class="recruit-badge">※募集中</span>
+<th>募集職種</th>
+<td>② 現場事務（施工管理者）<span class="recruit-badge">※募集中</span>
 </td>
 </tr>
 
@@ -901,14 +920,14 @@ footer a[href^="tel:"] {
 </tr>
 
 <tr>
-<th>休日</th>
+<th>休　日</th>
 <td>
 日曜・祝日・第2土曜日・年末年始・GW・夏季休暇
 </td>
 </tr>
 
 <tr>
-<th>給与</th>
+<th>給　与</th>
 <td>経験・能力を考慮し決定</td>
 </tr>
 
