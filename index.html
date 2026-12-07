@@ -564,7 +564,7 @@ header.shrink nav a{
 nav{
   position:fixed;
   top:80px;
-  right:-100%;
+  right:0;
   width:150px;
 
   background:#fff;
@@ -576,11 +576,13 @@ nav{
   align-items:center;
 
   padding:15px 0;
-  transition:.35s ease;
+
+  transform:translateX(100%);
+  transition:transform .35s ease;
 }
 
 nav.active{
-  right:0;
+  transform:translateX(0);
 }
 
 nav a{
