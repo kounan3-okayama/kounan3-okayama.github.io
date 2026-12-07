@@ -1079,6 +1079,7 @@ document.querySelectorAll('a[href^="#"]').forEach(link => {
       e.preventDefault();
 
       header.classList.add("shrink");
+      isShrink = true;
 
       setTimeout(() => {
 
@@ -1113,13 +1114,29 @@ document.querySelectorAll("#nav a").forEach(link=>{
   });
 });
 
+let isShrink = false;
+
 window.addEventListener("scroll", () => {
 
-  if(!nav.classList.contains("active")){
-    header.classList.toggle("shrink", window.scrollY > 31);
+  if(nav.classList.contains("active")){
+    return;
   }
 
-});
+  const scrollY = window.scrollY;
+
+  // 50px以上スクロールしたら縮小
+  if(!isShrink && scrollY > 50){
+    header.classList.add("shrink");
+    isShrink = true;
+  }
+
+  // 10px以下まで戻ったら元のサイズ
+  else if(isShrink && scrollY < 10){
+    header.classList.remove("shrink");
+    isShrink = false;
+  }
+
+}, { passive: true });
 
 </script>
 </body>
