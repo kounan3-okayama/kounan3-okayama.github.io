@@ -495,17 +495,48 @@ footer{
   transform:translateY(0);
 }
 
-.fade-in{
+.hero{
   opacity:0;
-  animation:fadeIn 3.0s ease forwards;
+  animation:heroFadeIn 1.8s ease forwards;
 }
 
-@keyframes fadeIn{
+@keyframes heroFadeIn{
   from{
     opacity:0;
   }
   to{
     opacity:1;
+  }
+}
+
+.hero h1,
+.hero p,
+.hero .btn{
+  opacity:0;
+  transform:translateY(20px);
+  animation:heroTextFadeIn 1s ease forwards;
+}
+
+.hero h1{
+  animation-delay:1.8s;
+}
+
+.hero p{
+  animation-delay:2.5s;
+}
+
+.hero .btn{
+  animation-delay:3.2s;
+}
+
+@keyframes heroTextFadeIn{
+  from{
+    opacity:0;
+    transform:translateY(20px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
   }
 }
 
@@ -718,14 +749,14 @@ footer a[href^="tel:"] {
 <section class="hero">
 
 <div>
-<h1 class="fade-in">
+<h1>
 地域の皆様に支えられ<br>
 創業60年以上<br>
 ライフラインを支える<br>
 水まわりのプロ
 </h1>
 
-<p class="fade-in">
+<p>
 給排水設備・配水管布設・漏水修理まで 丁寧に対応いたします
 </p>
 
