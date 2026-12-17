@@ -491,15 +491,15 @@ footer{
 }
 
 .hero h1{
-  animation-delay:2.8s;
+  animation-delay:2.0s;
 }
 
 .hero p{
-  animation-delay:3.2s;
+  animation-delay:2.4s;
 }
 
 .hero .btn{
-  animation-delay:3.6s;
+  animation-delay:2.8s;
 }
 
 @keyframes heroTextFadeIn{
