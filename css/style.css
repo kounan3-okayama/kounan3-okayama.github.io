@@ -331,7 +331,9 @@ section{
 }
 
 .service-img{
+  display:block;
   width:32%;
+  max-width:32%;
   height:185px;
   object-fit:cover;
   border-radius:10px;
@@ -669,13 +671,15 @@ section{
     padding:20px;
   }
 
-  .service-img{
-    width:90%;
-    height:auto;
-    aspect-ratio:13 / 8;
-    object-fit:cover;
-    margin-bottom:15px;
-  }
+.service-img{
+  display:block;
+  width:90%;
+  max-width:90%;
+  height:auto;
+  aspect-ratio:13 / 8;
+  object-fit:cover;
+  margin:0 auto 15px;
+}
 
   .service-text h3{
     margin-bottom:12px;
