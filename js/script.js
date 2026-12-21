@@ -86,3 +86,16 @@ window.addEventListener("scroll", () => {
   }
 
 }, { passive: true });
+
+document.querySelector(".hero").addEventListener("contextmenu", function(e) {
+  e.preventDefault();
+});
+
+document.querySelectorAll("img").forEach(img => {
+
+  img.addEventListener("contextmenu", function(e) {
+    e.preventDefault();
+  });
+
+});
+

@@ -199,6 +199,9 @@ nav a:hover::after{
   padding:20px;
 
   margin-bottom:120px;
+
+  -webkit-user-select:none;
+  user-select:none;
 }
 
 .hero h1{
@@ -313,6 +316,35 @@ section{
 .card h3{
   color:#00649b;
   margin-bottom:15px;
+}
+
+.service-card{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  gap:35px;
+  padding:25px;
+}
+
+.service-text{
+  flex:1;
+}
+
+.service-img{
+  width:32%;
+  height:185px;
+  object-fit:cover;
+  border-radius:10px;
+  flex-shrink:0;
+  margin:0;
+}
+
+.service-text h3{
+  margin-bottom:15px;
+}
+
+.service-text p{
+  line-height:1.9;
 }
 
 .works{
@@ -630,6 +662,29 @@ section{
   padding:30px;
 }
 
+  .service-card{
+    display:flex;
+    flex-direction:column;
+    row-gap:20px;
+    padding:20px;
+  }
+
+  .service-img{
+    width:90%;
+    height:auto;
+    aspect-ratio:13 / 8;
+    object-fit:cover;
+    margin-bottom:15px;
+  }
+
+  .service-text h3{
+    margin-bottom:12px;
+  }
+
+.card{
+  padding:20px;
+}
+
 .company{
   padding:20px;
 }
@@ -686,4 +741,11 @@ footer a[href^="tel:"] {
   color: #fff !important;
   text-decoration: none !important;
 }
+}
+
+img {
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
 }
