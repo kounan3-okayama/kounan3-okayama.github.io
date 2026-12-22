@@ -308,11 +308,6 @@ section{
     box-shadow .35s ease;
 }
 
-.card:hover{
-  transform:translateY(-10px);
-  box-shadow:0 18px 35px rgba(0,119,182,.15);
-}
-
 .card h3{
   color:#00649b;
   margin-bottom:15px;
